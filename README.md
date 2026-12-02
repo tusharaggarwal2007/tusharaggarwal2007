@@ -54,7 +54,7 @@
 
 ## 📫 Connect With Me
 <p align="center">
-  <a href="https://portfoliotushar.rf.gd/"><img src="https://img.shields.io/badge/Portfolio-00FF66?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfolio"/></a>
+  <a href="https://tusharaggarwal.me/"><img src="https://img.shields.io/badge/Portfolio-00FF66?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/tusharaggarwal2007/"><img src="https://img.shields.io/badge/LinkedIn-6366F1?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/tusharagga2007"><img src="https://img.shields.io/badge/Twitter-22D3EE?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <a href="https://instagram.com/tusharaggarwal2007"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
